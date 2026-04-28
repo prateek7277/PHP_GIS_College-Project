@@ -1,0 +1,28 @@
+.gis-table{
+width:100%;
+}
+.gis-table th{
+background-color:#F90;
+color:#fff;
+font-size:19px;
+padding:7px;
+}
+.gis-table td{
+padding:7px;
+font-size:17px;
+color:#000;
+}
+.gis-table tr:nth-child(odd){
+background-color:#DFFBE4;
+padding:7px;
+}
+.gis-table tr:nth-child(even){
+background-color:#F6F2D2;
+padding:7px;
+}
+.gis-table tr:hover{
+background-color:#FDD;
+padding:7px;
+border-bottom:1px solid red;
+}
+
